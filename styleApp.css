@@ -1,0 +1,30 @@
+body{
+    font-family: Arial, sans-serif;
+}
+
+.container{
+    width:500px;
+    margin:50px auto;
+    border:1px solid black;
+    text-align:center;
+}
+
+.header{
+    padding:15px;
+    border-bottom:1px solid black;
+    font-weight:bold;
+}
+
+.menu{
+    padding:10px;
+    border-bottom:1px solid black;
+}
+
+.content{
+    padding:50px;
+}
+
+.footer{
+    padding:15px;
+    border-top:1px solid black;
+}
